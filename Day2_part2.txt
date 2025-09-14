@@ -1,0 +1,5 @@
+I wrote this program to read multiple reports from a file, where each report contains a sequence of numbers. 
+I created a function is_safe_report that checks if a sequence is safe by making sure it is either all increasing or all decreasing and that the difference between adjacent numbers is between 1 and 3. 
+After reading the input from file I stored each report in a 2D array.
+I first checked if the report was already safe. If it was not safe, I tried removing one element at a time and checked again to see if the sequence became safe. 
+Finally, I counted all the reports that were safe either directly or after removing one element and printed the total.

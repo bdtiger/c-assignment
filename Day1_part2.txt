@@ -1,0 +1,5 @@
+I wrote this program to read two numbers from each line of a file and store them into two separate arrays.
+After that, I sorted both arrays in ascending order using qsort. 
+Then, I calculated the frequency of each number in the second array. 
+To compute a similarity score by I used the formula (frequency of number in first array X that number from first array) and summing up the results. 
+Finally, I printed the total similarity score.

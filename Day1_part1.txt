@@ -1,0 +1,4 @@
+I wrote this program to read two numbers from each line of a file and store them into two separate arrays.
+After that, I sorted both arrays in ascending order using qsort. 
+Finally I calculated the total distance by summing up the absolute differences of the corresponding elements in the sorted arrays
+and printed the result.
