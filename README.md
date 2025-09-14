@@ -1,4 +1,4 @@
-# Advent of Code 2024 - Assignment Instructions
+# C Programming Assignment for course - Advance Computer Science Studies in Sweden
 
 For this assignment, you will solve **4 problems** from the [2024 Advent of Code Programming Challenge](https://adventofcode.com/2024). There are 25 days, each with 2 parts (a total of 50 problems). You may choose **any 4 parts** (either part 1 or part 2 from any day).
 
